@@ -5,6 +5,7 @@ __pycache__/
 .ruff_cache/
 .venv/
 venv/
+.idea/
 build/
 dist/
 *.egg-info/
@@ -13,4 +14,3 @@ output/
 data/raw/
 data/interim/
 data/features.csv
-
